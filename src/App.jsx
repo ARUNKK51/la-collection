@@ -1,6 +1,6 @@
 
 import './App.css'
-import Navbar from './components/navbar'
+import Navbar from './components/Navbar'
 import Home from './components/Home'
 import {Routes,Route} from "react-router-dom"
 import Products from './components/Products'
