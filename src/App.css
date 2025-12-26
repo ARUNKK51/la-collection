@@ -1,0 +1,11 @@
+/* NavBar */
+.navbar-nav a
+{
+    font-size: 18px;
+}
+.loading
+{
+    animation: none !important;
+    opacity: 1 !important;
+    display: block !important;
+}
